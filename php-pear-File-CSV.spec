@@ -14,7 +14,7 @@ Summary:        Read and write of CSV files
 Group:          Development/Libraries
 License:        BSD
 URL:            http://pear.php.net/package/File_CSV
-Source0:        http://pear.php.net/get/%{pear_name}-%{version}.tgz
+Source0:        http://pear.php.net/get/File_CSV-%{version}.tgz
 
 # https://pear.php.net/bugs/19255 patch fails with php 5.4
 Patch0:         file-csv-test.patch
