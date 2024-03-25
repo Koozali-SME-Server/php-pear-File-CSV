@@ -1,4 +1,4 @@
-NAME := ${REPO_NAME}
+NAME := php-pear-File-CSV
 SPECFILE = $(firstword $(wildcard *.spec))
 
 define find-makefile-common
